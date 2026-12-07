@@ -26,7 +26,8 @@ public class ChatController {
     @PostMapping("/chat")
     String chat(@RequestBody ChatRequest request) {
         return chatClient.prompt()
-                .system(systemSpec -> systemSpec.text(systemPrompt))
+                .system(systemSpec -> systemSpec
+                        .text(systemPrompt))
                 .user(userSpec -> userSpec
                         .text(userPrompt)
                         .param("pregunta", request.message()))
