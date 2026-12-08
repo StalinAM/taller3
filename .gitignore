@@ -46,3 +46,16 @@ bin/
 modelos/
 
 .env
+
+### React / Vite (06.chat-copilotkit) ###
+06.chat-copilotkit/node_modules/
+06.chat-copilotkit/dist/
+06.chat-copilotkit/dist-ssr/
+06.chat-copilotkit/coverage/
+06.chat-copilotkit/.vite/
+06.chat-copilotkit/*.local
+06.chat-copilotkit/*.log
+06.chat-copilotkit/tsconfig*.tsbuildinfo
+06.chat-copilotkit/.env.*
+!06.chat-copilotkit/.env.example
+06.chat-copilotkit/pnpm-workspace.yaml
